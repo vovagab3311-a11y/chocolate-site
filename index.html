@@ -2,8 +2,8 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
-    <title>РЁРѕРєРѕР»Р°РґРЅС‹Р№ РіРёРґ</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шоколадный гид</title>
     <style>
         * {
             margin: 0;
@@ -23,15 +23,15 @@
         }
 
         .card {
-            max-width: 400px;
+            max-width: 440px;
             width: 100%;
             background: #f7efe8;
             background-image: linear-gradient(145deg, #f5e8dc, #e7d5c4);
-            border-radius: 56px 56px 48px 48px;
-            padding: 40px 28px 36px;
-            box-shadow: 0 30px 40px rgba(0,0,0,0.6), 0 0 0 2px #6b3f28 inset, 0 0 0 4px #b48a70 inset;
+            border-radius: 60px 60px 48px 48px;
+            padding: 44px 32px 38px;
+            box-shadow: 0 30px 50px rgba(0,0,0,0.7), 0 0 0 2px #6b3f28 inset, 0 0 0 4px #b48a70 inset;
             text-align: center;
-            transition: transform 0.2s ease;
+            transition: transform 0.25s ease;
         }
 
         .card:hover {
@@ -39,7 +39,7 @@
         }
 
         .logo {
-            font-size: 44px;
+            font-size: 48px;
             font-weight: 700;
             letter-spacing: 2px;
             color: #3e2417;
@@ -52,9 +52,9 @@
             display: inline-block;
             background: #3e2417;
             color: #f5e3d4;
-            padding: 0 10px;
+            padding: 0 14px;
             border-radius: 40px;
-            font-size: 28px;
+            font-size: 30px;
             line-height: 1.4;
             margin: 0 4px;
         }
@@ -67,7 +67,7 @@
             border-top: 2px dashed #b28b74;
             border-bottom: 2px dashed #b28b74;
             display: inline-block;
-            padding: 6px 16px;
+            padding: 6px 20px;
             margin-bottom: 28px;
             font-weight: 500;
             background: rgba(255, 235, 215, 0.3);
@@ -79,7 +79,7 @@
             height: 6px;
             background: linear-gradient(90deg, #5a3a28, #a77b62, #5a3a28);
             border-radius: 10px;
-            margin: 0 auto 28px;
+            margin: 0 auto 30px;
         }
 
         .btn-group {
@@ -92,8 +92,8 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 12px;
-            padding: 16px 20px;
+            gap: 14px;
+            padding: 18px 24px;
             border-radius: 60px;
             font-size: 18px;
             font-weight: 600;
@@ -102,10 +102,15 @@
             background: #3e2417;
             background: linear-gradient(145deg, #4f3020, #2f1a10);
             box-shadow: 0 8px 0 #1c0f08, 0 10px 20px rgba(0,0,0,0.3);
-            transition: all 0.08s linear;
+            transition: all 0.12s ease;
             border: 1px solid #9f7b66;
             letter-spacing: 0.5px;
             position: relative;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 0 #1c0f08, 0 18px 30px rgba(0,0,0,0.4);
         }
 
         .btn:active {
@@ -113,61 +118,74 @@
             box-shadow: 0 2px 0 #1c0f08, 0 8px 16px rgba(0,0,0,0.4);
         }
 
-        .btn i {
-            font-size: 26px;
-            line-height: 1;
-            filter: drop-shadow(0 2px 2px rgba(0,0,0,0.3));
+        .btn .icon {
+            font-size: 24px;
+            font-weight: 700;
+            width: 36px;
+            height: 36px;
+            line-height: 36px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.12);
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .btn .label {
+            flex: 1;
+            text-align: center;
+            font-size: 17px;
+        }
+
+        .btn .arrow {
+            font-size: 20px;
+            opacity: 0.7;
+            flex-shrink: 0;
         }
 
         .btn-instagram {
-            background: linear-gradient(145deg, #6d3a2a, #4d251a);
+            background:
+            ear-gradient(145deg, #6d3a2a, #4d251a);
         }
-        .btn-instagram i {
+        .btn-instagram .icon {
+            background: rgba(255, 200, 150, 0.2);
             color: #f8c8b0;
         }
 
         .btn-telegram {
             background: linear-gradient(145deg, #5f4a3a, #3a2c20);
         }
-        .btn-telegram i {
+        .btn-telegram .icon {
+            background: rgba(180, 210, 240, 0.2);
             color: #b7d9f0;
         }
 
         .btn-max {
             background: linear-gradient(145deg, #7a4d35, #4d2c1e);
         }
-        .btn-max i {
+        .btn-max .icon {
+            background: rgba(255, 210, 150, 0.2);
             color: #f5d6b0;
         }
 
         .btn-whatsapp {
-background: linear-gradient(145deg, #4f6a4a, #2d4028);
+            background: linear-gradient(145deg, #4f6a4a, #2d4028);
         }
-        .btn-whatsapp i {
+        .btn-whatsapp .icon {
+            background: rgba(170, 240, 170, 0.2);
             color: #b0f0b0;
         }
 
-        .btn .label {
-            flex: 1;
-            text-align: center;
-        }
-
-        .btn .emoji {
-            font-size: 28px;
-        }
-
         .footer {
-            margin-top: 32px;
-            font-size: 12px;
+            margin-top: 34px;
+            font-size: 13px;
             color: #7a604e;
             letter-spacing: 1px;
             opacity: 0.7;
             border-top: 1px solid #d6bfae;
-            padding-top: 18px;
+            padding-top: 20px;
         }
 
-        /* Р”Р»СЏ РјРѕР±РёР»СЊРЅС‹С… - С‡СѓС‚СЊ РјРµР»СЊС‡Рµ */
-        @media (max-width: 480px) {
+        max-width: 480px {
             .card {
                 padding: 30px 18px 28px;
                 border-radius: 40px;
@@ -179,8 +197,14 @@ background: linear-gradient(145deg, #4f6a4a, #2d4028);
                 font-size: 16px;
                 padding: 14px 16px;
             }
-            .btn i {
-                font-size: 22px;
+            .btn .icon {
+                width: 30px;
+                height: 30px;
+                line-height: 30px;
+                font-size: 18px;
+            }
+            .btn .label {
+                font-size: 15px;
             }
         }
     </style>
@@ -188,44 +212,40 @@ background: linear-gradient(145deg, #4f6a4a, #2d4028);
 <body>
     <div class="card">
         <div class="logo">
-            рџЌ« <span>CHOC</span> рџЌ«
+            [ CHOC ]
         </div>
         <div class="subtitle">Premium treats</div>
         <div class="choco-divider"></div>
 
         <div class="btn-group">
-            <!-- Instagram -->
             <a href="https://www.instagram.com/k_moscow_13?igsi=bWkybGR4Znk1MzZ6" target="_blank" class="btn btn-instagram">
-                <i>рџ“ё</i>
+                <span class="icon">IG</span>
                 <span class="label">Instagram</span>
-                <span class="emoji">рџЌ¬</span>
+                <span class="arrow">→</span>
             </a>
 
-            <!-- Telegram -->
             <a href="https://t.me/Premium_chocolate_13" target="_blank" class="btn btn-telegram">
-                <i>вњ€пёЏ</i>
+                <span class="icon">TG</span>
                 <span class="label">Telegram</span>
-                <span class="emoji">рџЌ«</span>
+                <span class="arrow">→</span>
             </a>
 
-            <!-- MAX -->
             <a href="https://max.ru/u/f9LHodD0cOIXUGIsI4XBa5RBdauBUJZ7hakDAQfElge0S8myiADFoJtoUOs" target="_blank" class="btn btn-max">
-                <i>в­ђ</i>
+                <span class="icon">★</span>
                 <span class="label">MAX</span>
-                <span class="emoji">рџЌ©</span>
+                <span class="arrow">→</span>
             </a>
 
-            <!-- WhatsApp -->
             <a href="https://wa.me/qr/RZXPJGJY3DIGI1" target="_blank" class="btn btn-whatsapp">
-                <i>рџ’¬</i>
+                <span class="icon">WA</span>
                 <span class="label">WhatsApp</span>
-                <span class="emoji">рџЌЄ</span>
+                <span class="arrow">→</span>
             </a>
         </div>
 
         <div class="footer">
-            вњ¦ РЅР°Р¶РјРё вЂ” Рё С‚С‹ РІ РјРёСЂРµ С€РѕРєРѕР»Р°РґР° вњ¦
+            нажми — и ты в мире шоколада
         </div>
     </div>
 </body>
-</html>
+</html> lin
